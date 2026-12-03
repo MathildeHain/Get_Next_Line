@@ -6,7 +6,7 @@
 /*   By: mathain <mathain@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 06:00:56 by mathain           #+#    #+#             */
-/*   Updated: 2026/12/03 06:13:57 by mathain          ###   ########.fr       */
+/*   Updated: 2026/12/03 06:18:07 by mathain          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,17 @@
 #  define BUFFER_SIZE 42
 # endif
 
+typedef struct s_stock
+{
+	char	*data;
+	size_t	len;
+	size_t	cap;
+}	t_stock;
+
 size_t	ft_strlen(const char *s);
 char	*ft_strchr(const char *s, int c);
+void	*ft_copy(char *dst, const char *src, size_t n);
+int		ft_append(t_stock *s, char *buf, size_t n);
 char	*get_next_line(int fd);
 
 #endif
